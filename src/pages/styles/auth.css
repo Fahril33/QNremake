@@ -1,0 +1,144 @@
+.login {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  width: 100vw;
+  background-color: #fff6c9;
+  gap: 30px;
+}
+
+.login-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  /* background-color: #f5f5f5; */
+  user-select: none;
+}
+
+.login-title {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: rgb(81, 74, 0);
+}
+
+.login-title span:first-child {
+  font-size: 3rem;
+  line-height: 1;
+  font-weight: 700;
+  margin-bottom: -0.5rem;
+}
+
+.login-content img {
+  height: 230px;
+}
+
+.login-madefor {
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+
+.login-footer {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.text-wrapper {
+  align-items: center;
+  display: inline-block;
+  vertical-align: bottom;
+  height: 1.7em; /* Sesuaikan dengan line-height */
+  overflow: hidden;
+  position: relative;
+  margin-left: 8px;
+}
+
+.text-animator {
+  display: flex;
+  flex-direction: column;
+  animation: slideUp 14s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+}
+
+.text-animator span {
+  font-size: 1.5rem;
+  line-height: 1.18;
+  display: block;
+  height: 2rem;
+  color: #3b82f6; /* Beri warna aksen agar lebih keren */
+  font-weight: bold;
+}
+
+@keyframes slideUp {
+  0%,
+  12% {
+    transform: translateY(0);
+  }
+  14%,
+  26% {
+    transform: translateY(-2em);
+  }
+  28%,
+  40% {
+    transform: translateY(-4em);
+  }
+  42%,
+  54% {
+    transform: translateY(-6em);
+  }
+  56%,
+  68% {
+    transform: translateY(-8em);
+  }
+  70%,
+  82% {
+    transform: translateY(-10em);
+  }
+  84%,
+  96% {
+    transform: translateY(-12em);
+  }
+  100% {
+    transform: translateY(0);
+  } /* Kembali ke awal */
+}
+
+.login-form {
+  border-radius: 10px;
+  background-color: #f6a248;
+  padding: 40px 20px;
+  /* height: 280px; */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  gap: 1rem;
+  color: #ffffff;
+  transition: all 0.3s ease;
+}
+
+.login-form h2 {
+  text-align: center;
+  line-height: 1;
+}
+
+.login-register {
+  font-size: small;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+
+.login-register span {
+  cursor: pointer;
+  color: #091d3e;
+}
+
+.login-register span:hover {
+  text-decoration: underline;
+  font-weight: 500;
+}

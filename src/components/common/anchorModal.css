@@ -1,0 +1,21 @@
+.anchor-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.anchor-trigger {
+  cursor: pointer;
+}
+
+.anchor-modal {
+  position: absolute;
+  top: calc(100% + 8px); /* tepat di bawah trigger */
+  right: 0;
+  min-width: 200px;
+  background: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  z-index: 1000;
+}
