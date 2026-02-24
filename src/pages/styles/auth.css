@@ -142,3 +142,18 @@
   text-decoration: underline;
   font-weight: 500;
 }
+
+
+/*
+:::: Mobile Responsive
+*/
+
+@media screen and (max-width: 768px) {
+  .login {
+    flex-direction: column-reverse;
+  }
+
+  .login-content img {
+    height: 150px;
+  }
+}

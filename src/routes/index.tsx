@@ -1,10 +1,12 @@
 import { createBrowserRouter } from "react-router-dom";
 import { MainLayout } from "../components/layout/MainLayout";
-import { Other } from "../pages/Other";
 import { Notes } from "../pages/Notes";
 import AuthPage from "../pages/auth/authPage";
 import { RequireAuth } from "../pages/auth/RequireAuth";
 import { GuestOnly } from "../pages/auth/GuestOnly";
+import Home from "../pages/Home";
+import Task from "../pages/Task";
+import Event from "../pages/Event";
 
 export const router = createBrowserRouter([
   {
@@ -14,9 +16,11 @@ export const router = createBrowserRouter([
         path: "/",
         element: <MainLayout />,
         children: [
-          { index: true, element: <Notes /> },
+          { index: true, element: <Home /> },
+          { path: "home", element: <Home /> },
           { path: "notes", element: <Notes /> },
-          { path: "other", element: <Other /> },
+          { path: "task", element: <Task /> },
+          { path: "event", element: <Event /> },
         ],
       },
     ],

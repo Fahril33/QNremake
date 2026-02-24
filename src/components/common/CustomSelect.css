@@ -1,0 +1,75 @@
+
+.custom-select {
+  width: fit-content;
+  position: relative;
+  cursor: pointer;
+  color: white;
+  font-size: 14px;
+}
+
+.selected {
+  background-color: #FF9B51;
+  padding: 6px 8px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 110px;
+}
+
+.selected span {
+  font-size:smaller;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  justify-content: center;
+}
+
+.selected span img {
+  filter: invert(1);
+}
+
+.arrow {
+  width: 12px;
+  height: 12px;
+  fill: white;
+  transform: rotate(-90deg);
+  transition: transform 0.2s ease;
+}
+
+.custom-select.open .arrow {
+  transform: rotate(0deg);
+}
+
+.options {
+  position: absolute;
+  top: 110%;
+  left: 0;
+  background-color: #2a2f3b;
+  border-radius: 6px;
+  padding: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+
+  opacity: 0;
+  transform: translateY(-10px);
+  pointer-events: none;
+  transition: 0.2s ease;
+}
+
+.custom-select.open .options {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+.option {
+  padding: 6px 10px;
+  border-radius: 4px;
+  transition: background 0.2s ease;
+}
+
+.option:hover {
+  background-color: #323741;
+}

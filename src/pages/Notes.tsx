@@ -1,9 +1,13 @@
 import "./notes.css";
-
+import { useState } from "react";
+import CustomSelect from "../components/common/customSelect";
 export const Notes = () => {
+
+  const [timeFilterValue, setTimeFilterValue] = useState<string>("Sort by");
+  
   return (
     <div>
-      <div className="notes-items folder-section">
+      {/* <div className="notes-items folder-section">
         <div className="notes-heading">
           <span>Folders</span>
           <img
@@ -40,20 +44,15 @@ export const Notes = () => {
             </div>
           </div>
         </div>
-      </div>
+      </div> */}
       <div className="notes-items notes-section">
-        <div className="notes-heading">
-          <span>Notes</span>
-          <img
-            src="https://img.icons8.com/?size=100&id=99926&format=png&color=000000"
-            alt=""
-            style={{ width: "20px", height: "20px" }}
-          />
-        </div>
         <div className="notes-filters">
-          <span>Today</span>
-          <span>This Week</span>
-          <span>This Month</span>
+          <CustomSelect
+            options={["by default", "by folder"]}
+            defaultValue={timeFilterValue}
+            image="https://img.icons8.com/?size=100&id=3720&format=png&color=000000"
+            onChange={(value) => setTimeFilterValue(value)}
+          />
         </div>
         <div className="notes-list">
           <div className="notes-card notes-cards">
@@ -81,17 +80,10 @@ export const Notes = () => {
                 eaque libero natus vero facilis alias ratione, odit dignissimos
                 eveniet ipsum dolore, suscipit quos eum. Lorem ipsum dolor sit
                 amet consectetur adipisicing elit. Rerum et illo atque dolorum
-                assumenda corrupti eaque libero natus vero facilis alias ratione,
-                odit dignissimos eveniet ipsum dolore, suscipit quos eum.
+                assumenda corrupti eaque libero natus vero facilis alias
+                ratione, odit dignissimos eveniet ipsum dolore, suscipit quos
+                eum.
               </p>
-            </div>
-            <div className="notes-card-footer">
-              <img
-                src="https://img.icons8.com/?size=100&id=85570&format=png&color=000000"
-                alt=""
-                style={{ width: "20px", height: "20px" }}
-              />
-              <span className="notes-card-due-date">2025-12-19</span>
             </div>
           </div>
         </div>

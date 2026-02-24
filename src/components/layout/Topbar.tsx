@@ -4,9 +4,20 @@ import "./topbar.css";
 export const Topbar = () => {
   return (
     <div className="topbar">
-      <div className="search">
-        <input type="text" placeholder="Find something here..." />
+      {/* <div className="navbar-trigger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div> */}
+      <div className="notes-heading">
+        <span>Notes</span>
+        {/* <img
+          src="https://img.icons8.com/?size=100&id=99926&format=png&color=000000"
+          alt=""
+          style={{ width: "20px", height: "20px" }}
+        /> */}
       </div>
+
       <div className="profile">
         <span>Name Na Uvuvwevwe</span>
 
